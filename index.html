@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saffron Table Restaurant — Practice Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <div class="logo">Saffron Table</div>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+  <div class="hero-text">
+    <h1>Fresh Food, Warm Welcome</h1>
+    <p>A practice restaurant website with a live menu filter, cart and table reservation form. All dishes and prices are sample data.</p>
+    <a class="btn" href="#menu">See Menu</a>
+  </div>
+</header>
+
+<section id="menu" class="section">
+  <h2>Our Menu</h2>
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="starters">Starters</button>
+    <button class="filter-btn" data-filter="mains">Mains</button>
+    <button class="filter-btn" data-filter="desserts">Desserts</button>
+    <button class="filter-btn" data-filter="drinks">Drinks</button>
+  </div>
+  <input id="search" type="search" placeholder="Search dishes...">
+  <div id="menuGrid" class="grid"></div>
+</section>
+
+<section class="section alt">
+  <h2>Your Order</h2>
+  <div id="cartBox">
+    <p id="cartEmpty">Your cart is empty. Add dishes from the menu.</p>
+    <ul id="cartList"></ul>
+    <p class="total">Total: <span id="cartTotal">Rs 0</span></p>
+    <button id="clearCart" class="btn secondary">Clear Cart</button>
+  </div>
+</section>
+
+<section id="reserve" class="section">
+  <h2>Reserve a Table</h2>
+  <form id="reserveForm" novalidate>
+    <label>Your name <input name="name" required placeholder="e.g. Ali Khan"></label>
+    <label>Phone <input name="phone" required placeholder="03XX-XXXXXXX"></label>
+    <label>Date <input name="date" type="date" required></label>
+    <label>Guests
+      <select name="guests">
+        <option>2</option><option>4</option><option>6</option><option>8+</option>
+      </select>
+    </label>
+    <p id="formMsg" class="msg"></p>
+    <button class="btn" type="submit">Reserve</button>
+  </form>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>FAQ</h2>
+  <div class="faq-item"><button class="faq-q">Is this a real restaurant?</button><div class="faq-a">No. This is a practice website. All dishes, prices and details are sample data.</div></div>
+  <div class="faq-item"><button class="faq-q">Do you deliver?</button><div class="faq-a">In this sample site, delivery is shown as a demo feature only.</div></div>
+  <div class="faq-item"><button class="faq-q">Can I book for a party?</button><div class="faq-a">Yes, use the reservation form and choose 8+ guests.</div></div>
+</section>
+
+<footer><p>Saffron Table — practice project. Sample data only.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
